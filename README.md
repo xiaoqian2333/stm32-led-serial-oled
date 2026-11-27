@@ -49,4 +49,3 @@ __HAL_LINKDMA(&huart1, hdmatx, hdma_usart1_tx);
 - STM32F1 HAL/CMSIS：STM32CubeF1 FW_F1 V1.8.7。
 - SSD1306 OLED 显示控制参考：[4ilo/ssd1306-stm32HAL](https://github.com/4ilo/ssd1306-stm32HAL)（MIT License）和 [afiskon/stm32-ssd1306](https://github.com/afiskon/stm32-ssd1306)（MIT License）。本工程自行实现软件 I²C 传输层，以满足作业要求。
 
-
